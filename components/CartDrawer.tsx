@@ -5,7 +5,7 @@ import { useCart } from "@/components/CartContext";
 import { buildCartWhatsApp, formatPrice, isRestaurantOpen } from "@/lib/whatsapp";
 
 export default function CartDrawer() {
-  const { items, removeItem, updateQuantity, clearCart, total, count, isOpen, closeCart } =
+  const { items, removeItem, updateQuantity, clearCart, total, isOpen, closeCart } =
     useCart();
   const [address, setAddress] = useState("");
   const [addressError, setAddressError] = useState(false);

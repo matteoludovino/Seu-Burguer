@@ -78,7 +78,6 @@ export default function Hero() {
               Conheça nossa história
             </a>
           </div>
-
         </div>
 
         <div

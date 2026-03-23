@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Footer() {
   const year = new Date().getFullYear();
 
@@ -5,7 +7,7 @@ export default function Footer() {
     <footer className="bg-brand-bg border-t border-brand-border py-10">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
-          <img src="/images/logo.png" alt="Seu Burguer" className="h-9 w-auto" />
+          <Image src="/images/logo.png" alt="Seu Burguer" width={100} height={36} className="h-9 w-auto" />
         </div>
 
         <p className="font-body text-xs text-brand-muted text-center">

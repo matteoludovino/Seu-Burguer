@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const values = [
   {
     icon: "🥩",
@@ -67,10 +69,11 @@ export default function About() {
                     "radial-gradient(ellipse at 30% 50%, #F97316 0%, transparent 60%)",
                 }}
               />
-              <img
+              <Image
                 src="/images/hamb-1.png"
                 alt="Hamburger"
-                className="relative w-full h-full object-cover select-none"
+                fill
+                className="object-cover select-none"
               />
               <div className="absolute bottom-4 left-4 right-4 bg-brand-bg/80 backdrop-blur rounded-2xl p-4">
                 <p className="font-body text-xs text-brand-muted">Localização</p>

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { useCart } from "@/components/CartContext";
 
@@ -37,7 +38,7 @@ export default function Header() {
       >
         <nav className="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
           <a href="#home">
-            <img src="/images/logo.png" alt="Seu Burguer" className="h-11 w-auto" />
+            <Image src="/images/logo.png" alt="Seu Burguer" width={120} height={44} className="h-11 w-auto" priority />
           </a>
 
           <ul className="hidden md:flex items-center gap-8">
